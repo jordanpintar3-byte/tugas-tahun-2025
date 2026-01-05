@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Postcard Kenangan</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Segoe UI';
+}
+
+/* Glow */
+.glow{
+    position:absolute;
+    width:600px;
+    height:400px;
+    background:radial-gradient(circle,rgba(80,140,255,.6),transparent);
+    filter:blur(60px);
+}
+
+/* Card */
+.card{
+    width:500px;
+    height:320px;
+    perspective:1500px;
+    position:relative;
+}
+
+.card-inner{
+    width:100%;
+    height:100%;
+    transition:1.2s;
+    transform-style:preserve-3d;
+    cursor:pointer;
+}
+
+.card:hover .card-inner{
+    transform:rotateY(180deg);
+}
+
+.side{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:20px;
+    backface-visibility:hidden;
+    box-shadow:0 20px 40px rgba(0,0,0,.8);
+    overflow:hidden;
+}
+
+/* Front */
+.front{
+    background:#0d47a1;
+    color:white;
+    padding:30px;
+}
+
+.front h1{
+    margin:0;
+    font-size:28px;
+}
+
+/* Sticker image */
+.front img{
+    width:260px;
+    height:146px;
+    object-fit:cover;
+    border-radius:15px;
+    border:6px solid white;
+    position:absolute;
+    right:30px;
+    bottom:30px;
+    transform:rotate(-10deg);
+}
+
+/* Back */
+.back{
+    background:#102a43;
+    color:white;
+    transform:rotateY(180deg);
+    padding:30px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.back p{
+    font-size:18px;
+    line-height:1.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<div class="card">
+    <div class="card-inner">
+
+        <!-- Front -->
+        <div class="side front">
+            <h1>Kenangan: novemer 2025😀</h1>
+            <img src="bddc307b-269e-49dd-9ae7-1975edc7a4e7.jpeg">
+        </div>
+
+        <!-- Back -->
+        <div class="side back">
+            <p>
+            Kenangan nongkrong bersama teman-teman sebelum liburan sekolah menjadi momen yang sangat berharga. 
+            Kami duduk bersama, berbincang, tertawa, dan menikmati kebersamaan tanpa memikirkan tugas dan ujian.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
